@@ -28,8 +28,8 @@ repositories {
 
     mavenCentral {
         content {
-            excludeGroupByRegex("com\\.jetbrains\\..*")
-            excludeGroupByRegex("org\\.jetbrains\\.intellij\\.plugins(\\..*)?")
+            excludeGroupByRegex("com\\.jetbrains\\.intellij(\\..*)?")
+            excludeGroupByRegex("com\\.jetbrains\\.plugins(\\..*)?")
             excludeGroup("webide")
             excludeGroup("idea")
             excludeGroup("bundledPlugin")
