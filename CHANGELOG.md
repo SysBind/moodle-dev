@@ -26,6 +26,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0).
 - Removed `MoodleManagerListener` (registration moved to `plugin.xml`) and registered bundled inspection profile via `<bundledInspectionProfile/>`.
 
 ### Fixed
+- Fixed CI build failure by updating `platformVersion` from expired EAP build `263.3889.75` to `2026.3.1` and `com.dmarcotte.handlebars` to `263.7307.101`.
 - Fixed CI build failure during plugin packaging by disabling `buildSearchableOptions` task for expired IDE builds.
 - Fixed compatibility and compilation in `MoodlePHPNewClassAction` with newer IntelliJ Platform/PHP plugin by calling `getSelectedClassCreationType()` and removing final `hasCustomProperties` override.
 - Resolved binary incompatibility by removing final `getId()` override in `MoodlePluginGenerator`.
