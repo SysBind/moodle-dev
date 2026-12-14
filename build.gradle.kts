@@ -21,11 +21,22 @@ kotlin {
 
 // Configure project's dependencies
 repositories {
-    mavenCentral()
-
     // IntelliJ Platform Gradle Plugin Repositories Extension - read more: https://plugins.jetbrains.com/docs/intellij/tools-intellij-platform-gradle-plugin-repositories-extension.html
     intellijPlatform {
         defaultRepositories()
+    }
+
+    mavenCentral {
+        content {
+            excludeGroup("webide")
+            excludeGroup("idea")
+            excludeGroup("bundledPlugin")
+            excludeGroup("bundledModule")
+            excludeGroup("localIde")
+            excludeGroup("com.jetbrains.plugins")
+            excludeGroup("com.jetbrains.intellij.java")
+            excludeModule("com.jetbrains", "jbr")
+        }
     }
 }
 
